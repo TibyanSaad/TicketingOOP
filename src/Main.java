@@ -1,9 +1,9 @@
 
 public class Main {
-    public static void main(String[] args){
+    public static void main(String[] args) {
 
-        Ticket t1 = new ComplaintTicket("C1","SLOW INTERNET","CONNECTION SPEED");
-        Ticket t2 = new FeedbackTicket("F2","KEEP IT UP!!", 3);
+        Ticket t1 = new ComplaintTicket("C1", "SLOW INTERNET", "CONNECTION SPEED");
+        Ticket t2 = new FeedbackTicket("F2", "KEEP IT UP!!", 3);
         System.out.println(t1.getId());
         System.out.println(t2.getId());
     }

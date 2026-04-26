@@ -7,10 +7,11 @@ abstract public class Ticket {
     private int LocalDateTime;
 
     //constructor
-    public Ticket(String id, String comment){
-        this.id =id;
-        this.comment= comment;
+    public Ticket(String id, String comment) {
+        this.id = id;
+        this.comment = comment;
     }
+
     //setters
     public void setId(String id) {
         this.id = id;

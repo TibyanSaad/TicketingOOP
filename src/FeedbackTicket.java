@@ -6,20 +6,22 @@ public class FeedbackTicket extends Ticket {
 
     FeedbackTicket(String id, String comment, int rating) {
         super(id, comment);
-        if(rating > 5 || rating < 0){
+        if (rating > 5 || rating < 0) {
             System.out.println("Rating must be 1-5");
-        }else {
+        } else {
             this.rating = rating;
         }
     }
 
-    private String buildPrefixedId(){
+    private String buildPrefixedId() {
         return "F-";
     }
+
     @Override
-    public String getId(){
+    public String getId() {
         return buildPrefixedId() + UUID.randomUUID();
     }
+
     public int getRating() {
         return rating;
     }

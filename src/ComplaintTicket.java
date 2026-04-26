@@ -16,19 +16,20 @@ public class ComplaintTicket extends Ticket {
         return type;
     }
 
-    private String buildPrefixedId(){
+    private String buildPrefixedId() {
         return "C-";
     }
+
     @Override
-    public String getId(){
-        return buildPrefixedId()+ UUID.randomUUID();
+    public String getId() {
+        return buildPrefixedId() + UUID.randomUUID();
     }
 
     public void setType(String type) {
         this.type = type;
     }
 
-    public static int getNumberOfTickets(){
+    public static int getNumberOfTickets() {
         return numberOfTickets;
     }
 
