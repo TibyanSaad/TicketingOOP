@@ -1,4 +1,3 @@
-package org.example.fromtibyan.sprint6.clierppolymorph;
 
 import java.util.UUID;
 
