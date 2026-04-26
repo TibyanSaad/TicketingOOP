@@ -4,10 +4,11 @@ abstract public class Ticket {
     private String comment;
 
     //constructor
-    public Ticket(String id, String comment){
-        this.id =id;
-        this.comment= comment;
+    public Ticket(String id, String comment) {
+        this.id = id;
+        this.comment = comment;
     }
+
     //setters
     public void setId(String id) {
         this.id = id;
@@ -16,6 +17,7 @@ abstract public class Ticket {
     public void setComment(String comment) {
         this.comment = comment;
     }
+
     //getters
     public String getId() {
         return id;

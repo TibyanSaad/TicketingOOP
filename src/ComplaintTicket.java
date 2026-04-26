@@ -18,7 +18,7 @@ public class ComplaintTicket extends Ticket {
         this.type = type;
     }
 
-    public static int getNumberOfTickets(){
+    public static int getNumberOfTickets() {
         return numberOfTickets;
     }
 }

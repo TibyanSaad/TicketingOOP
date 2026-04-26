@@ -1,15 +1,16 @@
 
-public class FeedbackTicket extends Ticket{
+public class FeedbackTicket extends Ticket {
     private int rating;
 
     FeedbackTicket(String id, String comment, int rating) {
         super(id, comment);
-        if(rating > 5 || rating < 0){
+        if (rating > 5 || rating < 0) {
             System.out.println("Rating must be 1-5");
-        }else {
+        } else {
             this.rating = rating;
         }
     }
+
     public int getRating() {
         return rating;
     }
